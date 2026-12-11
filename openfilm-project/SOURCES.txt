@@ -1,0 +1,9 @@
+Earth: NASA Earth Observatory, Black Marble 2016, 3600x1800.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+Bloch sphere / X-gate reference: IBM Quantum Learning, Bits, gates, and circuits.
+https://quantum.cloud.ibm.com/learning/en/courses/utility-scale-quantum-computing/bits-gates-and-circuits
+S09 is an illustrative sequence, not a ten-qubit code simulation. A Bloch sphere does not fully represent an entangled register.
+Logo: local user-supplied vector PDF, white lettering on black.
+OpenFilm sticker library searched; decorative results were not used.
+ManvsMachine portfolio could not be reached. No claim of having watched or copied its films.
+No external film footage incorporated. V2 has no audio tracks.
